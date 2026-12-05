@@ -69,11 +69,7 @@
     .steps { grid-template-columns: 1fr; }
     .hero h1 { font-size: 1.9rem; }
   }
-  .ticker-row { display: flex; align-items: center; margin: 0 0 8px; }
-  .bookend { flex: 0 0 0.75in; display: flex; justify-content: center; align-items: center; }
-  .ticker-elf { height: 80px; width: auto; display: block; }
-  .ticker-elf.flip { transform: scaleX(-1); }
-  .ticker { flex: 1 1 auto; min-width: 0; overflow: hidden; white-space: nowrap; padding: 2px 0; font-family: system-ui, -apple-system, sans-serif; font-size: 1.25rem; font-weight: 800; letter-spacing: 0.02em; background: #fbf6ef; border: none; border-radius: 999px; }
+  .ticker { overflow: hidden; margin: 0 0 8px; white-space: nowrap; padding: 2px 0; font-family: system-ui, -apple-system, sans-serif; font-size: 1.25rem; font-weight: 800; letter-spacing: 0.02em; background: #fbf6ef; border: none; border-radius: 999px; }
   .ticker > span { display: inline-block; white-space: nowrap; animation: ticker-scroll 27.8s linear infinite; will-change: transform; }
   .ticker-unit { display: inline-block; background: #fff8ec; color: #9d0d1f; padding: 2px 22px 4px; margin: 0 8px; border: 1px solid rgba(157,13,31,0.5); border-radius: 999px; box-shadow: 0 1px 4px rgba(90,0,12,0.18); }
   .star { display: inline-block; filter: drop-shadow(0 0 4px rgba(255,190,0,0.95)) drop-shadow(0 0 10px rgba(255,160,0,0.65)); animation: ticker-glimmer 1.6s ease-in-out infinite; }
@@ -81,7 +77,6 @@
   @keyframes ticker-glimmer { 0%, 100% { transform: scale(1); opacity: 0.75; filter: drop-shadow(0 0 2px rgba(255,190,0,0.6)); } 50% { transform: scale(1.3); opacity: 1; filter: drop-shadow(0 0 7px rgba(255,200,0,1)) drop-shadow(0 0 16px rgba(255,160,0,0.9)); } }
   .flake { display: inline-block; margin: 0 4px; text-shadow: 0 0 5px rgba(126,200,227,0.8); }
   @keyframes ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  @media (max-width: 720px) { .bookend { flex-basis: 44px; } .ticker-elf { height: 56px; } }
   @media (prefers-reduced-motion: reduce) { .ticker > span { animation-duration: 80s; } .star { animation: none; } }
 </style>
 </head>
@@ -107,11 +102,7 @@
     <img src="images/clio-girlboss.jpg" alt="Clio, the face of Governed-AI">
   </div>
 
-  <div class="ticker-row">
-    <span class="bookend"><img class="ticker-elf" src="images/elf-girl.png" alt="Christmas elf"></span>
-    <div class="ticker"><span><span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> </span></div>
-    <span class="bookend"><img class="ticker-elf flip" src="images/elf-girl.png" alt="Christmas elf"></span>
-  </div>
+  <div class="ticker"><span><span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> <span class="ticker-unit"><span>🎄</span> <span>🎁</span> <span class="star">✨</span> Merry Christmas <span>🎄</span><span>🎁</span> 2026 <span class="star">✨</span> <span>🎁</span> <span>🎄</span></span> <span class="flake">❄️</span> </span></div>
 
   <section class="gap" id="gap">
     <h2>The gap</h2>
