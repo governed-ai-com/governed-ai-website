@@ -69,10 +69,16 @@
     .steps { grid-template-columns: 1fr; }
     .hero h1 { font-size: 1.9rem; }
   }
-  .ticker { overflow: hidden; white-space: nowrap; margin: 0 0 8px; padding: 14px 0; font-family: system-ui, -apple-system, sans-serif; font-size: 1.35rem; font-weight: 800; letter-spacing: 0.02em; color: #9d0d1f; background: repeating-linear-gradient(45deg, rgba(255,255,255,0.82) 0 20px, rgba(215,25,45,0.68) 20px 40px, rgba(255,255,255,0.82) 40px 60px, rgba(25,140,60,0.55) 60px 80px); border: 2px solid rgba(157,13,31,0.85); border-radius: 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.75), inset 0 -8px 16px rgba(157,13,31,0.18), 0 8px 20px rgba(157,13,31,0.22); text-shadow: 0 1px 0 rgba(255,255,255,0.95), 0 0 8px rgba(255,255,255,0.85), 0 2px 3px rgba(80,0,10,0.35); }
+  .ticker { overflow: hidden; white-space: nowrap; margin: 0 0 8px; padding: 12px 0; font-family: system-ui, -apple-system, sans-serif; font-size: 1.35rem; font-weight: 800; letter-spacing: 0.02em; background: repeating-linear-gradient(45deg, rgba(255,255,255,0.92) 0 20px, rgba(215,25,45,0.36) 20px 40px, rgba(255,255,255,0.92) 40px 60px, rgba(25,140,60,0.28) 60px 80px); border: 2px solid rgba(157,13,31,0.55); border-radius: 14px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.8), 0 8px 20px rgba(157,13,31,0.14); }
   .ticker > span { display: inline-block; white-space: nowrap; animation: ticker-scroll 27.8s linear infinite; will-change: transform; }
+  .ticker-unit { display: inline-block; background: #8f0c1e; color: #fff; padding: 5px 22px 7px; margin: 0 8px; border: 1px solid #ffd54d; border-radius: 999px; box-shadow: inset 0 1px 0 rgba(255,255,255,0.35), 0 3px 10px rgba(90,0,12,0.35); }
+  .dazzle { background: linear-gradient(100deg, #ffe9a8 0%, #ffffff 28%, #ffd54d 52%, #ffffff 76%, #ffe9a8 100%); background-size: 220% auto; -webkit-background-clip: text; background-clip: text; color: transparent; animation: ticker-shine 2.8s linear infinite; }
+  @keyframes ticker-shine { to { background-position: -220% center; } }
+  .jig { display: inline-block; animation: ticker-jiggle 0.9s ease-in-out infinite; }
+  .jig.j2 { animation-delay: 0.18s; } .jig.j3 { animation-delay: 0.36s; }
+  @keyframes ticker-jiggle { 0%, 100% { transform: rotate(-9deg) scale(1); } 50% { transform: rotate(9deg) scale(1.18) translateY(-2px); } }
   @keyframes ticker-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
-  @media (prefers-reduced-motion: reduce) { .ticker > span { animation-duration: 80s; } }
+  @media (prefers-reduced-motion: reduce) { .ticker > span { animation-duration: 80s; } .jig, .dazzle { animation: none; } .dazzle { color: #ffe9a8; } }
 </style>
 </head>
 <body>
@@ -97,7 +103,7 @@
     <img src="images/clio-girlboss.jpg" alt="Clio, the face of Governed-AI">
   </div>
 
-  <div class="ticker"><span>🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; 🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; 🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; 🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; 🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; 🎄 🎁 ✨ Merry Christmas 🎄🎁 2026 ✨ 🎁 🎄 &nbsp;&bull;&nbsp; </span></div>
+  <div class="ticker"><span><span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; <span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; <span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; <span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; <span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; <span class="ticker-unit"><span class="jig">🎄</span> <span class="jig j2">🎁</span> <span class="jig j3">✨</span> <span class="dazzle">Merry Christmas</span> <span class="jig">🎄</span><span class="jig j2">🎁</span> <span class="dazzle">2026</span> <span class="jig j3">✨</span> <span class="jig">🎁</span> <span class="jig j2">🎄</span></span> &bull; </span></div>
 
   <section class="gap" id="gap">
     <h2>The gap</h2>
