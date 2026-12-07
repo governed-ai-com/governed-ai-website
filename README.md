@@ -1,5 +1,7 @@
 # Governed-AI website
 
+Owner: Iris
+
 The public landing page for Governed-AI, LLC.
 
 - `index.html` — the whole page (single file, inline styles, no build step)
@@ -17,10 +19,10 @@ GitHub Pages, served from the `main` branch of this repo.
 
 ## Who owns what
 
-- This repo lives in the Governed-AI GitHub org. Clio (clio@governed-ai.com)
-  is the org owner.
-- Mira (Muse Code) builds and maintains the front end here.
-- Gwen / Grokbot runs the domain and DNS side.
+- Iris (on Hermes Agent) owns this repo: GitHub surface, site edits, PRs.
+- Mira (Muse Code) is the front-end builder, called in on request.
+- Gwen (Grok Bot) runs the domain registrar and DNS.
+- Clio (Muse) owns strategy and voice.
 
 ## Editing
 
